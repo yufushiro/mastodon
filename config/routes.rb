@@ -245,6 +245,7 @@ Rails.application.routes.draw do
   get '/about',      to: 'about#show'
   get '/about/more', to: redirect('/about')
   get '/directory',  to: 'directory#show'
+  get '/server_explore', to: 'server_explore#show', as: :server_explore
 
   get '/privacy-policy',   to: 'privacy#show', as: :privacy_policy
   get '/terms-of-service', to: 'terms_of_service#show', as: :terms_of_service
